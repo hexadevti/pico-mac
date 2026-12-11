@@ -18,6 +18,17 @@ pico-amiga. There is also an SDL2 desktop build for debugging.
 The ROM and System software are not included. A System 6.0.x or 7.0.x boot disk works best. The
 disk image is read and written in place, so keep a copy.
 
+## Install with PicoMultiLoader
+
+Download `pico-mac-pml-v<version>.zip` from the [latest release](https://github.com/hexadevti/pico-mac/releases/latest)
+and unzip it onto the root of the SD card. It makes the `/picomac/` folder with the firmware
+(`picomac-p4.bin`), `app.ini` and `icon.bmp`, so
+[PicoMultiLoader](https://github.com/hexadevti/PicoMultiLoader) shows it on Home with its icon,
+under Emulators. The ROM and the disk images go in the same folder (see above).
+
+To make the zip from a P4 build (`--build-path build-rel-p4`, see Building), run
+`python tools/pml-app/package.py <version>`. It writes `build-pml/picomac/` and the zip.
+
 ## Home screen
 
 As in pico-386, the home screen lists the **startups**. A startup is a named Mac: the machine,
